@@ -3,7 +3,7 @@ import re
 email_pat = r"^[\w.-]+@[\w.-]+\.[a-zA-Z]{2,}$"
 phone_pat = r"^(\+91[- ]?)?[6-9]\d{9}$"
 
-emails = ["asha.sharma@bank.in", "wrong@email", "hi@a.co"]
+emails = ["asha.sharma@example.in", "wrong@email", "hi@a.co"]
 phones = ["+91-9876543210", "5123456789", "9123456789"]
 
 for e in emails:

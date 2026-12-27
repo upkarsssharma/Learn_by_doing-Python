@@ -134,3 +134,11 @@ Learn_by_doing-Python/
 ---
 **Complete Companion Repo:** All **52 chapters**, **3 Mini-Projects**, and **2 Major Capstones** are live, tested, and ready to run!
 
+---
+
+## License & Disclaimers
+
+- **Code License:** Companion code, notebooks, tests, and sample CSV/JSON files are released under the [MIT License](LICENSE) © 2026 Er. Upkar Sharma.
+- **Book Prose:** Text and visual summary sheets in the published book *Learn by Doing: Python* remain All Rights Reserved.
+- **Trademarks:** Python, NumPy, Pandas, Matplotlib, Seaborn, Plotly, Bokeh, VS Code, GitHub, Google Colab, SQLite, MySQL, and Open-Meteo are trademarks of their respective owners. This repository is an independent educational resource.
+- **Sample Data:** Names, emails (`@example.in`/`@example.com`), store receipts, phone numbers, and offline market snapshot figures are illustrative placeholders for learning only — not real user data, live quotes, or financial advice.
