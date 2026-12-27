@@ -7,3 +7,9 @@ nbformat>=5.10
 requests>=2.31
 numpy>=1.26
 pandas>=2.2
+
+# Part VI: Visualization & Interactive Charts (Ch. 49–52)
+matplotlib>=3.8
+seaborn>=0.13
+plotly>=5.20
+bokeh>=3.4
