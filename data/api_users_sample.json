@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "name": "Asha Sharma",
+    "city": "Gwalior"
+  },
+  {
+    "id": 2,
+    "name": "Ravi Verma",
+    "city": "Indore"
+  },
+  {
+    "id": 3,
+    "name": "Neha Gupta",
+    "city": "Bhopal"
+  }
+]
