@@ -1,0 +1,42 @@
+{
+  "source": "demo_offline_snapshot",
+  "as_of": "2026-12-26",
+  "symbols": {
+    "NIFTY50": {
+      "sector": "Index",
+      "open": 24100.0,
+      "close": 24285.5,
+      "volume": 1200000
+    },
+    "RELIANCE": {
+      "sector": "Energy",
+      "open": 1310.0,
+      "close": 1328.4,
+      "volume": 540000
+    },
+    "TCS": {
+      "sector": "IT",
+      "open": 4120.0,
+      "close": 4095.0,
+      "volume": 310000
+    },
+    "INFY": {
+      "sector": "IT",
+      "open": 1885.0,
+      "close": 1912.5,
+      "volume": 420000
+    },
+    "HDFCBANK": {
+      "sector": "Banking",
+      "open": 1740.0,
+      "close": 1762.8,
+      "volume": 680000
+    },
+    "ICICIBANK": {
+      "sector": "Banking",
+      "open": 1295.0,
+      "close": 1310.2,
+      "volume": 490000
+    }
+  }
+}

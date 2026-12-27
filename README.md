@@ -106,5 +106,15 @@ Learn_by_doing-Python/
 | 36 | **Mini-Project 3:** CSV Report Cleaner | [`ch36.ipynb`](https://github.com/upkarsssharma/Learn_by_doing-Python/blob/main/notebooks/ch36.ipynb) | [Colab](https://colab.research.google.com/github/upkarsssharma/Learn_by_doing-Python/blob/main/notebooks/ch36.ipynb) | [`03_csv_report_cleaner/`](https://github.com/upkarsssharma/Learn_by_doing-Python/tree/main/mini_projects/03_csv_report_cleaner) | [`solutions/ch36/`](https://github.com/upkarsssharma/Learn_by_doing-Python/tree/main/solutions/ch36) |
 | 37 | Multi-Tasking: Python Threading | [`ch37.ipynb`](https://github.com/upkarsssharma/Learn_by_doing-Python/blob/main/notebooks/ch37.ipynb) | [Colab](https://colab.research.google.com/github/upkarsssharma/Learn_by_doing-Python/blob/main/notebooks/ch37.ipynb) | [`code/ch37/`](https://github.com/upkarsssharma/Learn_by_doing-Python/tree/main/code/ch37) | [`solutions/ch37/`](https://github.com/upkarsssharma/Learn_by_doing-Python/tree/main/solutions/ch37) |
 
-## Next Up
-- **Part V (Ch. 38–42):** 2 Major Capstone Projects — *Inventory & Billing System* and *Live Market Data Analyzer & Reporter* + Portfolio Wrap-Up.
+## Part V — Major Capstone Projects & Launchpad (Ch. 38–42)
+
+| Ch | Topic | GitHub Notebook | Open in Colab | Project Folder |
+| :---: | :--- | :--- | :--- | :--- |
+| 38 | **Capstone 1A:** Inventory & Billing — Design & DB | [`ch38.ipynb`](https://github.com/upkarsssharma/Learn_by_doing-Python/blob/main/notebooks/ch38.ipynb) | [Colab](https://colab.research.google.com/github/upkarsssharma/Learn_by_doing-Python/blob/main/notebooks/ch38.ipynb) | [`01_inventory_billing/`](https://github.com/upkarsssharma/Learn_by_doing-Python/tree/main/capstones/01_inventory_billing) |
+| 39 | **Capstone 1B:** Billing, Exports & `pytest` | [`ch39.ipynb`](https://github.com/upkarsssharma/Learn_by_doing-Python/blob/main/notebooks/ch39.ipynb) | [Colab](https://colab.research.google.com/github/upkarsssharma/Learn_by_doing-Python/blob/main/notebooks/ch39.ipynb) | [`01_inventory_billing/`](https://github.com/upkarsssharma/Learn_by_doing-Python/tree/main/capstones/01_inventory_billing) |
+| 40 | **Capstone 2A:** Live Market Data — Threaded Fetch | [`ch40.ipynb`](https://github.com/upkarsssharma/Learn_by_doing-Python/blob/main/notebooks/ch40.ipynb) | [Colab](https://colab.research.google.com/github/upkarsssharma/Learn_by_doing-Python/blob/main/notebooks/ch40.ipynb) | [`02_live_market_analyzer/`](https://github.com/upkarsssharma/Learn_by_doing-Python/tree/main/capstones/02_live_market_analyzer) |
+| 41 | **Capstone 2B:** Vectorized Analytics & Reports | [`ch41.ipynb`](https://github.com/upkarsssharma/Learn_by_doing-Python/blob/main/notebooks/ch41.ipynb) | [Colab](https://colab.research.google.com/github/upkarsssharma/Learn_by_doing-Python/blob/main/notebooks/ch41.ipynb) | [`02_live_market_analyzer/`](https://github.com/upkarsssharma/Learn_by_doing-Python/tree/main/capstones/02_live_market_analyzer) |
+| 42 | Portfolio Polish & Next: *Learn by Doing: Data Science* | [`ch42.ipynb`](https://github.com/upkarsssharma/Learn_by_doing-Python/blob/main/notebooks/ch42.ipynb) | [Colab](https://colab.research.google.com/github/upkarsssharma/Learn_by_doing-Python/blob/main/notebooks/ch42.ipynb) | — |
+
+---
+**Complete Companion Repo:** All **42 chapters**, **3 Mini-Projects**, and **2 Major Capstones** are live, tested, and ready to run!
