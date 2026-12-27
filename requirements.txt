@@ -1,0 +1,9 @@
+# Core tools for tests, notebooks & later chapters
+pytest>=8.0
+ipykernel>=6.29
+nbformat>=5.10
+
+# Part IV: APIs & Data (introduced in Ch. 32–35)
+requests>=2.31
+numpy>=1.26
+pandas>=2.2
