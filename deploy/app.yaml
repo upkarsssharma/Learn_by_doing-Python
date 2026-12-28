@@ -1,0 +1,4 @@
+runtime: python312
+entrypoint: gunicorn -b :$PORT wsgi:app
+env_variables:
+  APP_ENV: "production"

@@ -13,3 +13,11 @@ matplotlib>=3.8
 seaborn>=0.13
 plotly>=5.20
 bokeh>=3.4
+
+# Part VII: RESTful APIs, Flask, ML Serving & Deploy (Ch. 53–62)
+flask>=3.0
+flask-restx>=1.3
+flask-caching>=2.3
+scikit-learn>=1.4
+joblib>=1.4
+gunicorn>=22.0
