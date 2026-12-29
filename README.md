@@ -158,3 +158,10 @@ Learn_by_doing-Python/
 - **Trademarks:** Python, NumPy, Pandas, Matplotlib, Seaborn, Plotly, Bokeh, Flask, Flask-RESTX, Swagger, scikit-learn, joblib, pytest, gunicorn, Docker, Render, AWS, Microsoft Azure, Google Cloud Platform (GCP), VS Code, GitHub, Google Colab, SQLite, MySQL, and Open-Meteo are trademarks of their respective owners. This repository is an independent educational resource.
 - **Sample Data:** Names, emails (`@example.in`/`@example.com`), store receipts, phone numbers, synthetic ML loan examples (Ch. 61), and offline market snapshot figures (Ch. 40–41) are illustrative placeholders for learning only — not real user data, live quotes, or financial/credit advice.
 
+
+---
+
+## Feedback & Errata (Revised Edition 2.0)
+
+- **Found a typo or bug?** [Report it via GitHub Issues](https://github.com/upkarsssharma/Learn_by_doing-Python/issues/new?template=errata.yml) — valid corrections are checked before every print run.
+- **Confirmed Corrections Log:** See [`ERRATA.md`](ERRATA.md) (credited if you opt in).

@@ -1,0 +1,55 @@
+name: Errata / Typo / Code Issue
+description: Report a typo, wrong output, broken link, or code issue in Learn by Doing Python
+title: "p. ___ · Ch. ___ · "
+labels: ["errata"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        गलती बताने के लिए शुक्रिया! Valid errata अगले print run में fix होती हैं और (अगर आप चाहें) [`ERRATA.md`](../blob/main/ERRATA.md) में credit के साथ दर्ज की जाती हैं।
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Book Edition
+      options:
+        - "Revised Edition 2.0 (350 pp, Dec 2026)"
+        - "Edition 1.0 (194 pp)"
+        - "Digital PDF / Notebook only"
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Page & Chapter
+      placeholder: "e.g., p. 123 · Ch. 40 · Step 1"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Issue Type
+      options:
+        - "Typo / wording / Hindi spelling"
+        - "Code error or wrong output"
+        - "QR code / GitHub / Colab link"
+        - "Diagram / mind map / index page number"
+        - "Suggestion / feedback"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Python version & OS (for code issues)
+      placeholder: "e.g., Python 3.12.7 on Windows 11 / Google Colab"
+  - type: textarea
+    id: details
+    attributes:
+      label: What happened vs. what you expected
+      placeholder: "आपने क्या चलाया, क्या expected था, और असली output/traceback (copy-paste)…"
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Credit name for ERRATA.md (optional)
+      placeholder: "Leave blank if you prefer not to be listed"
