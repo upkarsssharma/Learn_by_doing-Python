@@ -26,15 +26,21 @@ conn.executemany(
 conn.commit()
 
 sql = """
-SELECT c.name, c.city, COUNT(o.id) AS n, COALESCE(SUM(o.amount), 0) AS total
+SELECT c.name, c.city,
+       COUNT(o.id) AS n,
+       COALESCE(SUM(o.amount), 0) AS total
 FROM customers c LEFT JOIN orders o ON o.customer_id = c.id
 GROUP BY c.id ORDER BY total DESC
 """
 for row in conn.execute(sql):
-    print(f"{row['name']:<5} {row['city']:<8} orders={row['n']} total={row['total']}")
+    print(
+        f"{row['name']:<5} {row['city']:<8} "
+        f"orders={row['n']} total={row['total']}"
+    )
 
 cur = conn.execute(
-    "UPDATE orders SET amount = amount * 1.05 WHERE customer_id = ?",
+    "UPDATE orders SET amount = amount * 1.05 "
+    "WHERE customer_id = ?",
     (1,),
 )
 print("Rows updated:", cur.rowcount)

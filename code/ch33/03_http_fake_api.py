@@ -9,7 +9,8 @@ def orders():
     if request.headers.get("Authorization") != "Bearer t0k":
         return jsonify(error="token missing"), 401
     city = request.args.get("city")
-    return jsonify([o for o in ORDERS if not city or o["city"] == city])
+    rows = [o for o in ORDERS if not city or o["city"] == city]
+    return jsonify(rows)
 
 
 @api.post("/orders")
@@ -22,8 +23,10 @@ def create():
 
 if __name__ == "__main__":
     c = api.test_client()
-    print(c.get("/orders").status_code, c.get("/orders").get_json())
+    r = c.get("/orders")
+    print(r.status_code, r.get_json())
     auth = {"Authorization": "Bearer t0k"}
     print(c.get("/orders?city=Delhi", headers=auth).get_json())
-    print(c.post("/orders", json={"item": "Chai", "qty": 2}).status_code)
+    r2 = c.post("/orders", json={"item": "Chai", "qty": 2})
+    print(r2.status_code)
     print(c.post("/orders", json={}).get_json())

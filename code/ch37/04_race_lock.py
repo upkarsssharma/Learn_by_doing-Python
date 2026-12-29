@@ -23,9 +23,13 @@ def sell_safe(n):
 if __name__ == "__main__":
     for fn in (sell_unsafe, sell_safe):
         stock["rice"] = 100
-        ts = [threading.Thread(target=fn, args=(25,)) for _ in range(4)]
+        ts = [
+            threading.Thread(target=fn, args=(25,))
+            for _ in range(4)
+        ]
         for t in ts:
             t.start()
         for t in ts:
             t.join()
-        print(f"{fn.__name__:<11} -> left: {stock['rice']} (expected 0)")
+        left = stock["rice"]
+        print(f"{fn.__name__:<11} -> left: {left} (expected 0)")

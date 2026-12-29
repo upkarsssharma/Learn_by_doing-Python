@@ -3,31 +3,46 @@ import os
 
 import jwt
 from flask import Flask, jsonify, request
-from werkzeug.security import check_password_hash, generate_password_hash
+from werkzeug.security import (
+    check_password_hash,
+    generate_password_hash,
+)
 
 app = Flask(__name__)
-SECRET = os.environ.get("JWT_SECRET", "dev-secret-change-me-32-bytes-long!")
-USERS = {"asha": {"pwd": generate_password_hash("chai@123"), "role": "admin"}}
+SECRET = os.environ.get(
+    "JWT_SECRET", "dev-secret-change-me-32-bytes-long!"
+)
+USERS = {
+    "asha": {
+        "pwd": generate_password_hash("chai@123"),
+        "role": "admin",
+    }
+}
 
 
 @app.post("/login")
 def login():
     body = request.get_json(silent=True) or {}
     user = USERS.get(body.get("username", ""))
-    if not user or not check_password_hash(user["pwd"], body.get("password", "")):
+    pwd = body.get("password", "")
+    if not user or not check_password_hash(user["pwd"], pwd):
         return jsonify(error="invalid credentials"), 401
-    exp = dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=30)
-    token = jwt.encode(
-        {"sub": body["username"], "role": user["role"], "exp": exp},
-        SECRET,
-        algorithm="HS256",
+    exp = dt.datetime.now(dt.timezone.utc) + dt.timedelta(
+        minutes=30
     )
+    payload = {
+        "sub": body["username"],
+        "role": user["role"],
+        "exp": exp,
+    }
+    token = jwt.encode(payload, SECRET, algorithm="HS256")
     return jsonify(access_token=token)
 
 
 @app.get("/me")
 def me():
-    token = request.headers.get("Authorization", "").removeprefix("Bearer ")
+    hdr = request.headers.get("Authorization", "")
+    token = hdr.removeprefix("Bearer ")
     try:
         claims = jwt.decode(token, SECRET, algorithms=["HS256"])
     except jwt.ExpiredSignatureError:
@@ -39,17 +54,13 @@ def me():
 
 if __name__ == "__main__":
     c = app.test_client()
-    bad = c.post("/login", json={"username": "asha", "password": "x"})
-    print("Bad login :", bad.status_code)
-    tok = c.post(
-        "/login", json={"username": "asha", "password": "chai@123"}
-    ).get_json()["access_token"]
+    bad_data = {"username": "asha", "password": "x"}
+    bad_code = c.post("/login", json=bad_data).status_code
+    print("Bad login :", bad_code)
+    ok_data = {"username": "asha", "password": "chai@123"}
+    tok = c.post("/login", json=ok_data).get_json()["access_token"]
     print("Token     :", tok[:20] + "...")
-    print(
-        "/me       :",
-        c.get("/me", headers={"Authorization": f"Bearer {tok}"}).get_json(),
-    )
-    print(
-        "Tampered  :",
-        c.get("/me", headers={"Authorization": f"Bearer {tok}x"}).get_json(),
-    )
+    ok_hdr = {"Authorization": f"Bearer {tok}"}
+    print("/me       :", c.get("/me", headers=ok_hdr).get_json())
+    bad_hdr = {"Authorization": f"Bearer {tok}x"}
+    print("Tampered  :", c.get("/me", headers=bad_hdr).get_json())

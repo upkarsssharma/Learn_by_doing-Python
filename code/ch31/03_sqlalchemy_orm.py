@@ -1,5 +1,10 @@
 from sqlalchemy import String, create_engine, func, select
-from sqlalchemy.orm import DeclarativeBase, Mapped, Session, mapped_column
+from sqlalchemy.orm import (
+    DeclarativeBase,
+    Mapped,
+    Session,
+    mapped_column,
+)
 
 
 class Base(DeclarativeBase):
@@ -28,12 +33,17 @@ if __name__ == "__main__":
         )
         s.commit()
 
-        cheap = s.scalars(
-            select(Product).where(Product.price < 400).order_by(Product.price)
+        stmt = (
+            select(Product)
+            .where(Product.price < 400)
+            .order_by(Product.price)
         )
-        print("Under 400:", [p.name for p in cheap])
+        print("Under 400:", [p.name for p in s.scalars(stmt)])
 
-        rice = s.scalars(select(Product).filter_by(name="Rice")).one()
+        rice = s.scalars(
+            select(Product).filter_by(name="Rice")
+        ).one()
         rice.price = 399  # auto UPDATE on commit
         s.commit()
-        print("Avg price:", round(s.scalar(select(func.avg(Product.price))), 2))
+        avg = s.scalar(select(func.avg(Product.price)))
+        print("Avg price:", round(avg, 2))
