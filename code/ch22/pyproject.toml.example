@@ -1,0 +1,11 @@
+[project]
+name = "kirana-billing"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = ["requests>=2.31", "pandas>=2.2"]
+
+[tool.ruff]
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]  # errors, pyflakes, import order

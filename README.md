@@ -165,3 +165,28 @@ Learn_by_doing-Python/
 
 - **Found a typo or bug?** [Report it via GitHub Issues](https://github.com/upkarsssharma/Learn_by_doing-Python/issues/new?template=errata.yml) — valid corrections are checked before every print run.
 - **Confirmed Corrections Log:** See [`ERRATA.md`](ERRATA.md) (credited if you opt in).
+
+---
+
+## Revised Edition 2.0 — Power-Ups, Deep Dives & Extensions
+
+All companion scripts referenced in Edition 2.0's ★ Power-Up / Deep-Dive spreads and Capstone Extend It pages:
+
+| Chapter / Page | Topic | Companion File(s) |
+| :--- | :--- | :--- |
+| Ch. 14 (`p.82`) | `enumerate`, `zip`, `:=`, `Counter`, `defaultdict`, `namedtuple` | [`04_enumerate_zip.py`](code/ch14/04_enumerate_zip.py) · [`05_collections_walrus.py`](code/ch14/05_collections_walrus.py) |
+| Ch. 16 (`p.93`) | Structural Pattern Matching (`match / case`) | [`04_match_commands.py`](code/ch16/04_match_commands.py) · [`05_match_dicts.py`](code/ch16/05_match_dicts.py) |
+| Ch. 18 (`p.105`) | Type Hints (`list[str]`, `X \| None`, `mypy`) | [`04_type_hints.py`](code/ch18/04_type_hints.py) |
+| Ch. 22 (`p.124–125`) | `datetime` (IST), `pyproject.toml`, `ruff`/`black`, `.env` | [`04_datetime_ist.py`](code/ch22/04_datetime_ist.py) · [`05_dotenv_demo.py`](code/ch22/05_dotenv_demo.py) · [`pyproject.toml.example`](code/ch22/pyproject.toml.example) · [`.env.example`](code/ch22/.env.example) |
+| Ch. 28 (`p.155`) | `@dataclass`, `__post_init__`, `frozen=True` | [`04_dataclass_product.py`](code/ch28/04_dataclass_product.py) |
+| Ch. 29 (`p.160–161`) | SQLite `JOIN`, `Row`, Transactions & Indexes | [`04_join_rowfactory.py`](code/ch29/04_join_rowfactory.py) · [`05_transaction_rollback.py`](code/ch29/05_transaction_rollback.py) |
+| Ch. 30 (`p.165`) | `argparse` CLI — Expense Tracker | [`mini_projects/01_expense_tracker/cli.py`](mini_projects/01_expense_tracker/cli.py) |
+| Ch. 31 (`p.172`) | SQLAlchemy 2.x ORM | [`03_sqlalchemy_orm.py`](code/ch31/03_sqlalchemy_orm.py) |
+| Ch. 33 (`p.184`) | HTTP Deep Dive (offline Flask fake API) | [`03_http_fake_api.py`](code/ch33/03_http_fake_api.py) |
+| Ch. 37 (`p.205–206`) | Race condition, `Lock`, `ThreadPoolExecutor`, `asyncio` | [`04_race_lock.py`](code/ch37/04_race_lock.py) · [`05_thread_pool.py`](code/ch37/05_thread_pool.py) · [`06_asyncio_gather.py`](code/ch37/06_asyncio_gather.py) |
+| Capstone 1 (`p.215`) | Extend It: Coupons (`InvalidCouponError`) & `GSTSlab` | [`extend_coupons.py`](capstones/01_inventory_billing/extend_coupons.py) |
+| Capstone 2 (`p.222`) | Extend It: `ThreadPoolExecutor` refactor | [`extend_pool_benchmark.py`](capstones/02_live_market_analyzer/extend_pool_benchmark.py) |
+| Ch. 56 (`p.290–291`) | Multi-file Flask Blueprints, Config & Error Handlers | [`code/ch56/kirana_api/`](code/ch56/kirana_api) |
+| Ch. 57 (`p.297–298`) | Password Hashing (`werkzeug`) & JWT Login (`PyJWT`) | [`03_password_hash.py`](code/ch57/03_password_hash.py) · [`04_jwt_login.py`](code/ch57/04_jwt_login.py) |
+| Ch. 59 (`p.307`) | FastAPI Comparison (Pydantic + Swagger) | [`03_fastapi_orders.py`](code/ch59/03_fastapi_orders.py) |
+| Ch. 62 (`p.324`) | Render Deploy WSGI Entry Example | [`deploy/wsgi_example.py`](deploy/wsgi_example.py) |
